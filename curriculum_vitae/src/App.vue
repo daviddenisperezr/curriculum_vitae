@@ -5,7 +5,7 @@
 </template>
 
 <script>
-import CustomComponent from './components/CustomComponent.vue'
+import CustomComponent from './components/customComponent/CustomComponent.vue'
 //import ExampleVueX from './components/ExampleVueX.vue'
 
 export default {

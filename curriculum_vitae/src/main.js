@@ -1,6 +1,6 @@
 import { createApp } from 'vue'
 
-import store from './components/store.js'
+import store from './domain/store.js'
 import App from './App.vue'
 
 const app = createApp(App)
