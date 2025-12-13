@@ -18,6 +18,7 @@
         :startDate="card.startDate"
         :endDate="card.endDate"
         :iconPath="card.iconPath"
+        :expirencesDescription="card.expirencesDescription"
       />   
     </div>
   </div>
@@ -42,41 +43,47 @@ export default {
           description: 'Trabajo para Telecom a traves de consultora',
           startDate: 'Abril 2012',
           endDate: 'Abril 2015',
-          iconPath: 'https://media.licdn.com/dms/image/v2/C4D0BAQGgFXdSD8x7NQ/company-logo_100_100/company-logo_100_100/0/1656942508382?e=1766620800&v=beta&t=5DSezx93DiIjvKpqeQ1KfCxwWDQPXDMHecO3qtocw_E'
+          iconPath: 'https://media.licdn.com/dms/image/v2/C4D0BAQGgFXdSD8x7NQ/company-logo_100_100/company-logo_100_100/0/1656942508382?e=1766620800&v=beta&t=5DSezx93DiIjvKpqeQ1KfCxwWDQPXDMHecO3qtocw_E',
+          expirencesDescription: 'Descripcion tareas en huenei khskfcns fwuhkushf isuh fuia hfuish fuiash fauh fauk hfakh fkau hfuia hfiahfiuse heuiwfh aukfiua fi'
         },
         {
           title: "SSr Sofware Development",
           description: 'Desarrollo de APPs Android',
           startDate: 'Febrero 2017',
           endDate: 'Agosto 2018',
-          iconPath: 'https://media.licdn.com/dms/image/v2/D4D0BAQHabs_ih_a2Mw/company-logo_100_100/company-logo_100_100/0/1714161758114/grupo_esfera_logo?e=1766620800&v=beta&t=V5QY1x3WrF6TTmImp5wR1suOh1-PRUYKPspy_iAvZdE'
+          iconPath: 'https://media.licdn.com/dms/image/v2/D4D0BAQHabs_ih_a2Mw/company-logo_100_100/company-logo_100_100/0/1714161758114/grupo_esfera_logo?e=1766620800&v=beta&t=V5QY1x3WrF6TTmImp5wR1suOh1-PRUYKPspy_iAvZdE',
+          expirencesDescription: 'Descripcion tareas en Telecom'
         },
         {
           title: "SSr Sofware Development",
           description: 'Trabajo en StartUp',
           startDate: 'Noviembre 2018',
           endDate: 'Noviembre 2020',
-          iconPath: 'https://media.licdn.com/dms/image/v2/C4E0BAQFqZnda3B2tSg/company-logo_100_100/company-logo_100_100/0/1631354439249?e=1766620800&v=beta&t=VeWqfiQ1PUh5sKSU4b_RSzHG6j_vhoocmEE9D1ps-bY'
+          iconPath: 'https://media.licdn.com/dms/image/v2/C4E0BAQFqZnda3B2tSg/company-logo_100_100/company-logo_100_100/0/1631354439249?e=1766620800&v=beta&t=VeWqfiQ1PUh5sKSU4b_RSzHG6j_vhoocmEE9D1ps-bY',
+          expirencesDescription: 'Descripcion tareas en Meli'
         },
         {
           title: "SSr Software Development",
           description: 'Desarrollo de iniciativas',
           startDate: 'Noviembre 2020',
           endDate:  'Agosto 2022',
-          iconPath: 'https://media.licdn.com/dms/image/v2/D4D0BAQGBWvG8qkeDWA/company-logo_100_100/B4DZUUsRzCGcAU-/0/1739808906936/mercadolibre_logo?e=1766620800&v=beta&t=9bjq4QUs__V5-IRxtGtn5TkWzsU9BzKYUqSW0rVWk7E'
+          iconPath: 'https://media.licdn.com/dms/image/v2/D4D0BAQGBWvG8qkeDWA/company-logo_100_100/B4DZUUsRzCGcAU-/0/1739808906936/mercadolibre_logo?e=1766620800&v=beta&t=9bjq4QUs__V5-IRxtGtn5TkWzsU9BzKYUqSW0rVWk7E',
+          expirencesDescription: 'Descripcion tareas en Meli'
         },
         {
           title: "Sr Software Development",
           description: 'Desarrollo de iniciativas',
           startDate: 'Agosto 2022',
           endDate:  'Abril 2025',
-          iconPath: 'https://media.licdn.com/dms/image/v2/D4D0BAQGBWvG8qkeDWA/company-logo_100_100/B4DZUUsRzCGcAU-/0/1739808906936/mercadolibre_logo?e=1766620800&v=beta&t=9bjq4QUs__V5-IRxtGtn5TkWzsU9BzKYUqSW0rVWk7E'
+          iconPath: 'https://media.licdn.com/dms/image/v2/D4D0BAQGBWvG8qkeDWA/company-logo_100_100/B4DZUUsRzCGcAU-/0/1739808906936/mercadolibre_logo?e=1766620800&v=beta&t=9bjq4QUs__V5-IRxtGtn5TkWzsU9BzKYUqSW0rVWk7E',
+          expirencesDescription: 'Descripcion tareas en Meli'
         },
         {
           title: "Project Leader",
           description: 'A cargo de un equipo de 5 personas',
           startDate: 'Abril 2025',
-          iconPath: 'https://media.licdn.com/dms/image/v2/D4D0BAQGBWvG8qkeDWA/company-logo_100_100/B4DZUUsRzCGcAU-/0/1739808906936/mercadolibre_logo?e=1766620800&v=beta&t=9bjq4QUs__V5-IRxtGtn5TkWzsU9BzKYUqSW0rVWk7E'
+          iconPath: 'https://media.licdn.com/dms/image/v2/D4D0BAQGBWvG8qkeDWA/company-logo_100_100/B4DZUUsRzCGcAU-/0/1739808906936/mercadolibre_logo?e=1766620800&v=beta&t=9bjq4QUs__V5-IRxtGtn5TkWzsU9BzKYUqSW0rVWk7E',
+          expirencesDescription: 'Descripcion tareas en Meli'
         } 
       ],
       profile: {
