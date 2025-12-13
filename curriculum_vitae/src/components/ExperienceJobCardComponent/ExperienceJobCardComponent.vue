@@ -6,7 +6,9 @@
       <p>{{ description }}</p>
       <div class="description-overlay" :class="{ 'show': showDescription }">
         <div class="description-content">
-          {{ expirencesDescription }}
+          {{ expirencesDescription.tasks }}<br><br>
+          {{ expirencesDescription.skills }}<br><br>
+          {{ expirencesDescription.project }}<br>
         </div>
       </div>
     </div>

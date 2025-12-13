@@ -22,8 +22,9 @@ export default {
       default: ''
     },
     expirencesDescription: {
-      type: String,
-      required: true
+      type: Object,
+      required: true,
+      default: () => ({})
     }
   }
 }
