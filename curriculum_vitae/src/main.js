@@ -1,5 +1,4 @@
 import { createApp } from 'vue'
-
 import store from './domain/store.js'
 import App from './App.vue'
 

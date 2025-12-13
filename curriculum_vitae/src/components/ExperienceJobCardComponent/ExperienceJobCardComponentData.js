@@ -20,6 +20,11 @@ export default {
     iconPath: {
       type: String,
       default: ''
+    },
+    expirencesDescription: {
+      type: Object,
+      required: true,
+      default: () => ({})
     }
   }
 }
